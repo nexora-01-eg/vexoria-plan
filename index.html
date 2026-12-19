@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VEXORIA · خطة محتوى مواطن إكس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#060606; --ink:#0b0a09; --gold:#C9A24B; --gold-2:#E9CE8F; --gold-dim:rgba(201,162,75,.35);
+  --cream:#F2E8D5; --cream-dim:rgba(242,232,213,.62); --red:#C4433A; --blue:#4C7FC4;
+  --glass:rgba(255,255,255,.045); --stroke:rgba(233,206,143,.18);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--black);color:var(--cream)}
+body{font-family:'Inter',system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
+  mix-blend-mode:screen}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(900px 600px at 80% -10%,rgba(201,162,75,.16),transparent 60%),
+             radial-gradient(700px 500px at 10% 100%,rgba(201,162,75,.10),transparent 65%)}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 22px 90px}
+.ar{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;line-height:2.25}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:300;letter-spacing:.02em;margin:0}
+.gold{color:var(--gold-2)}
+.glass{background:var(--glass);border:1px solid var(--stroke);border-radius:22px;
+  backdrop-filter:blur(18px) saturate(120%);-webkit-backdrop-filter:blur(18px) saturate(120%);
+  box-shadow:0 30px 70px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.06)}
+.vmark{width:44px;height:44px;display:inline-block;vertical-align:middle}
+.vmark path{fill:none;stroke:url(#gv);stroke-width:2.4;stroke-linecap:round}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0 10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .name{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.42em;color:var(--cream)}
+.brand .sub{font-size:12px;color:var(--cream-dim);letter-spacing:.14em}
+.hero{margin-top:34px;padding:52px 44px;position:relative;overflow:hidden}
+.hero .kicker{font-size:12px;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
+.hero h1{font-size:clamp(34px,5.2vw,62px);margin:16px 0 6px;line-height:1.12}
+.hero .lead{color:var(--cream-dim);max-width:64ch;font-size:16px}
+.hero .sig{margin-top:26px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--gold-2);direction:ltr;text-align:center}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chip{font-size:12.5px;padding:8px 14px;border-radius:999px;border:1px solid var(--stroke);background:rgba(255,255,255,.03);color:var(--cream-dim)}
+.chip b{color:var(--gold-2);font-weight:500}
+h2.section{font-size:clamp(26px,3.4vw,40px);margin:70px 0 8px}
+.section-sub{color:var(--cream-dim);font-size:14.5px;margin-bottom:28px;max-width:70ch}
+.ep{display:grid;grid-template-columns:88px 1fr;gap:26px;padding:30px 32px;margin-bottom:20px;position:relative;overflow:hidden}
+.ep .code{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold);letter-spacing:.06em}
+.ep .code small{display:block;font-size:10.5px;letter-spacing:.24em;color:var(--cream-dim);font-family:'Inter',sans-serif;margin-top:4px}
+.ep .hook{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,2.5vw,30px);line-height:1.28;color:var(--cream);direction:ltr;text-align:left}
+.ep .hook:before{content:"“"}
+.ep .hook:after{content:"”"}
+.ep .idea{margin-top:12px;font-size:15px;color:var(--gold-2)}
+.ep .layers{margin-top:14px;display:grid;gap:8px}
+.ep .layers div{font-size:14.5px;color:var(--cream-dim);padding-right:16px;position:relative}
+.ep .layers div:before{content:"·";position:absolute;right:0;color:var(--gold-dim)}
+.ep .layers div b{color:var(--cream);font-weight:500}
+.ep .close{margin-top:16px;padding-top:14px;border-top:1px solid rgba(233,206,143,.12);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17.5px;color:var(--cream);direction:ltr;text-align:left}
+.ep .close span{font-style:normal;font-size:10.5px;letter-spacing:.22em;color:var(--gold);margin-left:10px;font-family:'Inter',sans-serif}
+@media(max-width:640px){.ep{grid-template-columns:1fr;gap:10px}.hero{padding:34px 22px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9CE8F"/><stop offset="1" stop-color="#8a6a24"/></linearGradient></defs></svg>
+<div class="wrap">
+<header class="top">
+  <div class="brand">
+    <svg class="vmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 6 L24 42 L40 6"/><path d="M15 6 L24 26 L33 6" opacity=".55"/></svg>
+    <div><div class="name">VEXORIA</div><div class="sub">مواطن إكس · خطة المحتوى</div></div>
+  </div>
+  <div class="chip">النسخة التانية · ديسمبر ٢٠٢٦</div>
+</header>
+
+<section class="hero glass">
+  <div class="kicker">Two Series · Seven Episodes Each</div>
+  <h1>سلسلة عن <span class="gold">Vexoria</span><br>وسلسلة عن <span class="gold">مواطن إكس</span></h1>
+  <p class="lead ar">أربعتاشر حلقة، سبعة عن Vexoria وسبعة عن مواطن إكس. فيديو كل يوم، أقصى ٥٠ ثانية، وكل حلقة واقفة لوحدها. السلسلتين دول من غير أي دعوة مباشرة. الدعوة تبدأ من السلسلة التالتة، لما كل سلسلة تبقى نظام واحد من الستين.</p>
+  <div class="sig">Vexoria — your path to freedom.</div>
+  <div class="chips">
+    <div class="chip"><b>3 ثواني</b> هوك سؤال</div>
+    <div class="chip"><b>٥٠ ثانية</b> أقصى مدة</div>
+    <div class="chip"><b>٧ حلقات</b> في الأسبوع</div>
+    <div class="chip"><b>مفيش CTA</b> في السلسلتين الأولانيين</div>
+    <div class="chip"><b>صور</b> مع كل حلقة</div>
+  </div>
+</section>
+
+<h2 class="section">السلسلة الأولى · <span class="gold">Vexoria</span></h2>
+<p class="section-sub ar">سبع حلقات تجيب على سؤال واحد: إيه هي Vexoria. الاسم، والمؤسس، والستين أوضة، والتمن، وإيه اللي بيعمله فعلًا. كل حلقة تقفل بسؤال، ومفيش ولا حلقة بتطلب من المشاهد حاجة.</p>
+<div class="ep glass"><div class="code">S1E1<small>VEXORIA</small></div><div>
+  <div class="hook">What if the thing you are looking for already has a name you cannot pronounce?</div>
+  <div class="hookar ar">يعني: «لو الحاجة اللي بتدور عليها ليها اسم… وانت لسه مش قادر تنطقه؟»</div>
+  <div class="idea ar">الاسم مش براند، حالة. الكلمة اللي كانت بتتقال للباب قبل ما يبقى فيه باب.</div>
+  <div class="layers">
+    <div><b>قصة:</b> كلمة قديمة استخدموها للخروج قبل ما حد يرسم خريطة.</div>
+    <div><b>مثال:</b> كل لغة عندها كلمة للحرية، ومفيش لغة عندها كلمة لتمنها.</div>
+    <div><b>في الوش:</b> «Vexoria مش شركة. Vexoria اللي بيفضل منك بعد ما الضجة تسكت.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> لقطة لمواطن إكس واقف قدام حيطة عليها حرف V محفور، نور دهبي دافي، والكابشن على الجنب.</div>
+  <div class="close">Say it once. It will not feel like a word for long.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S1E2<small>VEXORIA</small></div><div>
+  <div class="hook">Do you think Vexoria is a course? Then it has already worked on you.</div>
+  <div class="hookar ar">يعني: «فاكر Vexoria كورس؟ يبقى اشتغلت عليك خلاص.»</div>
+  <div class="idea ar">Vexoria مش درس بيتحفظ، مكان بيتعاد فيه بناء العقل.</div>
+  <div class="layers">
+    <div><b>قصة:</b> راجل جمع ٤٠٠ كتاب ولسه بيتعصب على بنته.</div>
+    <div><b>مثال:</b> معلومة من غير هيكل تكديس، زي طوب من غير حيطة.</div>
+    <div><b>في الوش:</b> «إنت مش محتاج معلومات أكتر. إنت محتاج معمار.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> مكتب عليه كتب مكدسة، وفوقهم كارت واحد دهبي عليه حرف V.</div>
+  <div class="close">You have been feeding a mind that was never built.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S1E3<small>VEXORIA</small></div><div>
+  <div class="hook">How many systems do you think a human mind actually needs?</div>
+  <div class="hookar ar">يعني: «فاكر عقل الإنسان محتاج كام نظام؟»</div>
+  <div class="idea ar">ستين نظام في ١٢ مجال، بيتقالوا كأراضي مش كتالوج.</div>
+  <div class="layers">
+    <div><b>قصة:</b> مدينة فيها ستين أوضة ومفيش خريطة، فالناس عايشة في تلاتة.</div>
+    <div><b>مثال:</b> يسمّي تلات مجالات بس: الفلوس، الوقت، الكلام.</div>
+    <div><b>في الوش:</b> «أقدر أسمّي الستين. لو سمّيتهم هتجمعهم.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> ستين مربع صغير دهبي على أسود، تلاتة منهم بس مضيئين.</div>
+  <div class="close">Sixty rooms. You have been standing in the hallway.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S1E4<small>VEXORIA</small></div><div>
+  <div class="hook">Who founded Vexoria? Wrong question. Ask who needed it first.</div>
+  <div class="hookar ar">يعني: «مين أسس Vexoria؟ سؤال غلط. اسأل مين احتاجها الأول.»</div>
+  <div class="idea ar">المؤسس غياب: مفيش اسم ولا وش، وده اختيار مش نقص في القصة.</div>
+  <div class="layers">
+    <div><b>قصة:</b> بانٍ وقّع ولا حاجة، لأن التوقيع بيبني تمثال مش طريقة.</div>
+    <div><b>مثال:</b> كل حركة عاشت، ضاع وش مؤسسها وبقت الطريقة هي الفاضلة.</div>
+    <div><b>في الوش:</b> «مش هديك اسم. الأسماء بتخلص.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> كرسي فاضي في الأوضة، الكاميرا عليه، والنور جاي من ناحية واحدة.</div>
+  <div class="close">The founder has no face. That is why it is still alive.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S1E5<small>VEXORIA</small></div><div>
+  <div class="hook">Why would a teacher refuse to be free?</div>
+  <div class="hookar ar">يعني: «معلّم بيرفض يبقى مجاني… ليه؟»</div>
+  <div class="idea ar">مفيش حاجة ببلاش، والتمن مش دخل، التمن فلتر.</div>
+  <div class="layers">
+    <div><b>قصة:</b> راجل وزّع خريطة ببلاش، واتفرج على الناس وهي بترميها.</div>
+    <div><b>مثال:</b> النصيحة اللي ببلاش بتتساوى باللي دفعته فيها.</div>
+    <div><b>في الوش:</b> «اللي ببلاش محدش بيشيله.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> إيد ماسكة كارت دهبي، وخلفيتها ضل على الحيطة.</div>
+  <div class="close">The price is not money. Money is just the first proof you are serious.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S1E6<small>VEXORIA</small></div><div>
+  <div class="hook">What if you do not need more knowledge, but a structure to hold it?</div>
+  <div class="hookar ar">يعني: «لو اللي ناقصك مش معلومات… لكن هيكل يشيل المعلومات؟»</div>
+  <div class="idea ar">Vexoria بتدي معمار مش محتوى: كل نظام أوضة مقفولة على بعد واحد من حياتك.</div>
+  <div class="layers">
+    <div><b>قصة:</b> واحد عنده كل الكتب، ومش عارف ياخد قرار واحد.</div>
+    <div><b>مثال:</b> مكتبة من غير رفوف.</div>
+    <div><b>في الوش:</b> «كل نظام أوضة، والأوضة معمولة لواحد بس.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> ممر فيه أبواب كتير بنفس التصميم، وباب واحد مفتوح نوره دهبي.</div>
+  <div class="close">A room built for one person. Are you the one?<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S1E7<small>VEXORIA</small></div><div>
+  <div class="hook">Sixty rooms. Which one are you standing outside of?</div>
+  <div class="hookar ar">يعني: «ستين أوضة… وانت واقف بره أنهي واحدة؟»</div>
+  <div class="idea ar">قفلة السلسلة: بيوريه إنه واقف في الطرقة، وبيسيبه واقف. مفيش دعوة، ومفيش حل.</div>
+  <div class="layers">
+    <div><b>قصة:</b> راجل فضل واقف قدام باب عشرين سنة، مستني حد يفتح له.</div>
+    <div><b>مثال:</b> المفتاح كان في جيبه من أول يوم.</div>
+    <div><b>في الوش:</b> «السلسلة الجاية عني أنا. مين اللي بيتكلم.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> لقطة من ضهره في طرقة طويلة، أبواب على الجانبين، ونور دهبي في آخر الطرقة.</div>
+  <div class="close">The door was never locked. You just never knocked.<span>CLOSE</span></div>
+</div></div>
+<h2 class="section">السلسلة التانية · <span class="gold">مواطن إكس</span></h2>
+<p class="section-sub ar">سبع حلقات تجيب على السؤال التاني: مين اللي بيتكلم. تشخيصه للعقل اللي بيتدهور، وأصله، ومهنته، وهدفه. برضه مفيش دعوة مباشرة، بس هنا الشك بيتحوّل لشخص.</p>
+
+<div class="ep glass"><div class="code">S2E1<small>مواطن إكس</small></div><div>
+  <div class="hook">What if the version of you reading this is not the finished one?</div>
+  <div class="hookar ar">يعني: «لو النسخة اللي بتقرأ الكلام ده مش النسخة النهائية؟»</div>
+  <div class="idea ar">أول مرة يتكلم عن نفسه من غير تعريف، وبيزرع الشك إن اللي قدامه نسخة لسه بتتبني.</div>
+  <div class="layers">
+    <div><b>قصة:</b> راجل دهّن باب عشرين سنة، وعمره ما سأل إيه اللي وراه.</div>
+    <div><b>مثال:</b> غيّرت التليفون تلات مرات، وعقلك ولا مرة.</div>
+    <div><b>في الوش:</b> «أنا مش هنا أعلّمك. أنا هنا أوريك اللي ناقص.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> مواطن إكس قاعد على المكتب، نص وشه في الضل، وحرف V على الشاشة وراه.</div>
+  <div class="close">Some doors were never locked. You just never touched the handle.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S2E2<small>مواطن إكس</small></div><div>
+  <div class="hook">How much of what you call you was installed before you could say no?</div>
+  <div class="hookar ar">يعني: «كام حاجة فيك اتركّبت قبل ما تعرف تقول لأ؟»</div>
+  <div class="idea ar">عقلك اتركّب من إعدادات ناس تانية، ومحدش سألك.</div>
+  <div class="layers">
+    <div><b>قصة:</b> طفل اتّدى لغة مش اختارها، فكل فكرة بعده جت بكلمات حد تاني.</div>
+    <div><b>مثال:</b> «أنا مش شاطر في الحساب» ليها مؤلف، ومش إنت.</div>
+    <div><b>في الوش:</b> «ده مش عيب فيك. ده كود محدش راجعه.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> كارت فيه جملة واحدة، وكلمة واحدة بإحمرار وسط سطور رمادية.</div>
+  <div class="close">You have been quoting someone your whole life. Do you know their name?<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S2E3<small>مواطن إكس</small></div><div>
+  <div class="hook">Have you ever watched a mind rot while its owner kept smiling?</div>
+  <div class="hookar ar">يعني: «شفت عقل بيتدهور وصاحبه لسه مبتسم؟»</div>
+  <div class="idea ar">التدهور بيحصل من غير وجع: راحة، وضجة، ورأي مستعار.</div>
+  <div class="layers">
+    <div><b>قصة:</b> راجل ملا كل سكوت بشاشة، وسمّى اللي عمله «سلام».</div>
+    <div><b>مثال:</b> عضلة بتضمر من غير ما توجعك، والعقل نفس الحكاية.</div>
+    <div><b>في الوش:</b> «إنت مش هتحس. ده التصميم.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> أوضة مظلمة، وش واحد مضيء بنور الشاشة بس.</div>
+  <div class="close">The worst damage makes no sound.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S2E4<small>مواطن إكس</small></div><div>
+  <div class="hook">What if your stress is not a feeling, but a symptom?</div>
+  <div class="hookar ar">يعني: «لو الضغط اللي حاسس بيه مش إحساس… لكن عرَض؟»</div>
+  <div class="idea ar">اللي بتسميه ضغط وتشتيت وزهق، أعراض عقل محدش بناه.</div>
+  <div class="layers">
+    <div><b>قصة:</b> دكتور بيعالج الكحة وعمره ما بص في الرئة.</div>
+    <div><b>مثال:</b> بتبدأ كل حاجة، وبتخلّص ولا حاجة.</div>
+    <div><b>في الوش:</b> «دي مش صفات شخصية. دي أنظمة ناقصة.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> كارت فيه تلات كلمات بالأزرق: ضغط، تشتيت، زهق، وباقي الكارت فاضي.</div>
+  <div class="close">You have been treating a symptom and calling it a self.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S2E5<small>مواطن إكس</small></div><div>
+  <div class="hook">Do you want to know who I am, or who I was before this?</div>
+  <div class="hookar ar">يعني: «عايز تعرف أنا مين… ولا مين كنت قبل ده؟»</div>
+  <div class="idea ar">أول تعريف حقيقي بيه: كان موضوع تجربة قبل ما يبقى معلّم.</div>
+  <div class="layers">
+    <div><b>قصة:</b> عقله دخل كل نظام مرة، عشان يشوفوا هيكسر ولا لأ.</div>
+    <div><b>مثال:</b> «تسعة فشلوا معايا. منهم عرفت اللي بيشتغل.»</div>
+    <div><b>في الوش:</b> «أنا مش حكيم. أنا نتيجة تجربة.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> صورته بأربع زوايا على الشاشة، تلاتة منهم مقطوعة.</div>
+  <div class="close">They gave me a number before they gave me a name.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S2E6<small>مواطن إكس</small></div><div>
+  <div class="hook">What kind of engineer studies minds instead of machines?</div>
+  <div class="hookar ar">يعني: «إيه نوع المهندس اللي يدرس عقول مش ماكينات؟»</div>
+  <div class="idea ar">مهندس عقل، واحد من الستين، والوحيد اللي قرأ التسعة والخمسين.</div>
+  <div class="layers">
+    <div><b>قصة:</b> فكّ عقله قطعة قطعة، ورجّعه بأجزاء أقل.</div>
+    <div><b>مثال:</b> كل جهاز بتثق فيه اتصمّم، وعقلك شغّال بإعدادات المصنع.</div>
+    <div><b>في الوش:</b> «أنا واحد منهم. أنا اللي قرأ التسعة والخمسين.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> لوحة عليها ستين نقطة دهبي، ونقطة واحدة بس حواليها دايرة.</div>
+  <div class="close">Sixty were built. One of them learned to read.<span>CLOSE</span></div>
+</div></div>
+
+<div class="ep glass"><div class="code">S2E7<small>مواطن إكس</small></div><div>
+  <div class="hook">What do I want? Something you gave away a long time ago.</div>
+  <div class="hookar ar">يعني: «أنا عايز إيه؟ حاجة إنت رميتها من زمان.»</div>
+  <div class="idea ar">رسالته: جيل بيفكر بأنظمة، وده اللي بيخليه مش عايز أتباع.</div>
+  <div class="layers">
+    <div><b>قصة:</b> شاف جمع بيتفق مع شاشة ست ساعات، ومحدش فيهم عارف ليه.</div>
+    <div><b>مثال:</b> عقل يعرف يبني نظام واحد، عمره ما يبقى ملك حد.</div>
+    <div><b>في الوش:</b> «أنا مش عايز أتباع. أنا عايز ناس ملكش.»</div>
+  </div>
+  <div class="img ar"><b>صور:</b> كارت فاضي فيه كلمة واحدة بدهبي، والباقي مساحة سودا.</div>
+  <div class="close">I want you unowned. That is the whole plan.<span>CLOSE</span></div>
+</div></div>
+<h2 class="section">بعد كده · <span class="gold">٦٠ سلسلة</span></h2>
+<p class="section-sub ar">بعد السلسلتين دول، كل نظام من الستين بياخد سلسلته. ٦٠ سلسلة، ٦٠ أسبوع، كل سلسلة أسبوعين و١٤ حلقة. هنا بس تبدأ الدعوة المباشرة، مش قبل كده. الشكل:</p>
+<div class="season glass"><div class="no">S3<small>WEEK 1–2</small></div><div>
+  <h3 class="ar">أول نظام · «التسويف»</h3>
+  <div class="what ar">١٤ حلقة على نظام واحد: ٣ تعريف بيه، ٤ أعراض بيمسكها المشاهد في نفسه، ٤ أدوات، ٢ حدود للنظام، وحلقة واحدة تقفل بدعوة مباشرة: الباب مفتوح والاسم واللينك في البايو.</div>
+  <div class="why ar">ليه الشكل ده؟ لأنه بيتكرر ٦٠ مرة من غير ما يملّ: نفس الهوك الغامض، نفس الطبقات، وفي الآخر حلقة واحدة بتفتح الباب.</div>
+</div></div>
+<div class="season glass"><div class="no">S4–S62<small>60 WEEKS</small></div><div>
+  <h3 class="ar">نفس الشكل، نظام كل سلسلة</h3>
+  <div class="what ar">كل نظام بياخد أسبوعين، والحلقات بتتبني بنفس التلات طبقات، والدعوة بتفضل واحدة في آخر كل سلسلة. مفيش كتالوج في أي حلقة، ومفيش أكتر من نظام في السلسلة.</div>
+  <div class="why ar">الخطة بتوقف هنا. القصة دلوقتي «إحنا بدأنا»، والباقي بيتبني على رد الفعل مش على ورقة.</div>
+</div></div>
+
+<h2 class="section">الصور · <span class="gold">مع كل حلقة</span></h2>
+<p class="section-sub ar">الفيديو مش لوحده. كل حلقة بيطلع معاها تلات صور ثابتة، عشان بينتريست وغيرها بتشتغل على الصور مش على الفيديو.</p>
+<div class="season glass"><div class="no">3<small>PER EPISODE</small></div><div>
+  <div class="what ar"><b>١. كارت الهوك:</b> سؤال الحلقة بالعربي، دهبي على أسود زجاجي بملمس طباشيري، حرف V صغير تحت. مقاس ١٠٨٠×١٩٢٠ للستوري والريلز، و١٠٠٠×١٥٠٠ لبينتريست.</div>
+  <div class="what ar"><b>٢. لقطة الشخصية:</b> مواطن إكس في الأوضة بالوصف المكتوب جنب كل حلقة، من غير كلام، بس الكلمة المهمة بإحمرار. ١٠٨٠×١٩٢٠.</div>
+  <div class="what ar"><b>٣. كارت القفلة:</b> سطر القفلة بالإنجليزي وتحته معناه بالعربي، ١٠٨٠×١٠٨٠ و١٠٠٠×١٥٠٠.</div>
+  <div class="why ar">بينتريست: ٣ لـ٥ صفحات لكل فكرة، كل صفحة سطر واحد بس، والكلمة المهمة بإحمرار أو أزرق. والنشر: الفيديو وكارت الهوك في نفس اليوم، وكارتين تانيين على اليومين اللي بعدهم.</div>
+</div></div>
+
+<h2 class="section">الحسابات · <span class="gold">زي ما هي على السايت</span></h2>
+<p class="section-sub ar">دي الحسابات اللي موجودة فعلًا في فوتر vexoria-nine.vercel.app، منقولة حرفيًا. مفيش بينتريست في القايمة، ومفيش حساب على لينكدإن.</p>
+<div class="season glass"><div class="no">8<small>ACCOUNTS</small></div><div>
+  <div class="what ar" style="line-height:2.4">
+    إنستجرام · <b>@vexoria07</b> · instagram.com/vexoria07<br>
+    فيسبوك · <b>vexoria.07</b> · facebook.com/vexoria.07<br>
+    صفحة فيسبوك · <b>vexoria.027</b> · facebook.com/vexoria.027<br>
+    تيك توك · <b>@vexoria_027</b> · tiktok.com/@vexoria_027<br>
+    يوتيوب · <b>@VEXORIA07</b> · youtube.com/@VEXORIA07<br>
+    تليجرام · <b>@vexoria_027</b> · t.me/vexoria_027<br>
+    إكس · <b>@VEXORIA_07</b> · x.com/VEXORIA_07<br>
+    ثريدز · <b>@vexoria07</b> · threads.com/@vexoria07
+  </div>
+  <div class="why ar">ملحوظة: الأسماء مش واحدة على كل المنصات. فيه 07 وفيه _027. وكمان نسخة index.html اللي في ريبو vexoria فيها لينك تليجرام قديم t.me/VEXORIA_07، مش زي السايت. محتاج قرار: نثبّت اسم واحد.</div>
+</div></div>
+
+<h2 class="section">البايو · <span class="gold">اللي مكتوب دلوقتي</span></h2>
+<div class="season glass"><div class="no">BIO<small>AS IS</small></div><div>
+  <div class="what ar">السطر الإنجليزي: <b>A method for rebuilding your inner world — to become rare and in control.</b></div>
+  <div class="what ar">سطر الميتا بالعربي: <b>VEXORIA — منهج لإعادة بناء عالمك الداخلي. 60 نظاماً عبر 12 مجالاً من مجالات الحياة البشرية.</b></div>
+  <div class="what ar">الدور: <b>Founder · Mind Architect</b> / <b>مؤسِّس · مهندسُ عقول</b></div>
+  <div class="what ar">والجملة اللي في ABOUT: <b>Most content teaches you what to think. VEXORIA shows you how you are already thinking.</b></div>
+  <div class="why ar">اقتراحي، مش على السايت: <b>مؤسِّس VEXORIA · مهندس عقول. ٦٠ نظام في ١٢ مجال، للي عايز يبني عقله بدل ما يجمّل أعراضه.</b></div>
+</div></div>
+
+<footer>
+  <div class="sig">Vexoria — your path to freedom.</div>
+  <div class="ar">خطة محتوى مواطن إكس · سلسلتين ١٤ حلقة + ٦٠ سلسلة بعدهم · ديسمبر ٢٠٢٦</div>
+</footer>
+</div>
+<style>
+.hookar{font-size:15px;color:var(--cream);margin-top:10px;padding-right:14px;border-right:2px solid rgba(201,162,75,.45)}
+.ep .img{font-size:13.5px;color:var(--cream-dim);margin-top:12px}
+.ep .img b{color:var(--gold)}
+</style>
+</body>
+</html>
